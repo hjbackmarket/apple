@@ -12,14 +12,16 @@ const Navbar = () => {
         Navbar flex max-w-full h-[44px] items-center
   bg-[#F5F5F7CC] backdrop-blur-md
   transition-colors duration-300
-  hover:bg-white  '>
+  hover:bg-white 
+  justify-center
+   '>
             <ul className='  menu flex max-w-full mx-auto gap-x-[35px] items-center
   relative ' >
                 <li><a href="" className='text-[17px]'><FaApple /></a></li>
 
                 <li className=' group'>
                     <a href="" className='text-[12px] '>Store</a>
-                    <div className='fixed left-0 right-0 top-[44px]
+                    <div className='fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -79,7 +81,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Mac</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -145,7 +147,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Ipad</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -203,7 +205,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Iphone</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -264,7 +266,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Watch</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -324,7 +326,7 @@ const Navbar = () => {
 
                 <li className='group'>
                     <a href="" className='text-[12px]'>Vision</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -372,7 +374,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Airpods</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -419,7 +421,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>TV & Home</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -474,7 +476,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Entertainment</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -515,7 +517,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Accessories</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -557,7 +559,7 @@ const Navbar = () => {
 
                 <li className=' group'>
                     <a href="" className='text-[12px]'>Support</a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[35px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -609,7 +611,7 @@ const Navbar = () => {
 
                 <li className='group'>
                     <a href="" className='text-[20px]'><CiSearch /></a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[33px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
@@ -645,7 +647,7 @@ const Navbar = () => {
 
                 <li className='group'>
                     <a href="" className='text-[20px]'><LiaShoppingBagSolid /></a>
-                    <div className=' fixed left-0 right-0 top-[44px]
+                    <div className=' fixed left-0 right-0 top-[33px]
     w-screen
     bg-red-500
     opacity-0 translate-y-[-10px]
